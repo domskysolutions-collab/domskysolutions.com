@@ -1,0 +1,19 @@
+{
+  "id": "check-ai-research-cover",
+  "title": "How to Check AI Research Before You Publish",
+  "articleSlug": "/blog/check-ai-research-before-publishing",
+  "articleStatus": "published",
+  "sourceFiles": ["src/content/articles/check-ai-research.ts", "docs/editorial/verify-ai-research/brief-and-evidence.md"],
+  "contentType": "guide",
+  "intent": "workflow",
+  "audience": "Solo publishers checking AI-assisted research",
+  "decision": "Keep, narrow, remove or hold a factual claim after inspecting its evidence",
+  "message": "Inspect the source and scope before making an editorial decision",
+  "concept": "Three horizontal editorial lanes summarizing a manual review, distinct from the neighboring multi-column software comparisons; no product interface or automatic publication outcome",
+  "headline": "Check the claim.",
+  "steps": ["Source", "Scope", "Decision"],
+  "flow": true,
+  "variant": "lanes",
+  "alt": "Editorial diagram summarizing three checks: source, scope and decision.",
+  "method": "programmatic"
+}

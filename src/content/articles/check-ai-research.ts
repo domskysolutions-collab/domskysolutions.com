@@ -1,0 +1,111 @@
+import type { ArticleDocument } from '../types';
+import { PUBLIC_AUTHOR } from '../../data/site';
+
+const cover = {
+  src: '/images/guides/check-ai-research-cover.svg',
+  alt: 'Editorial diagram summarizing three checks: source, scope and decision.',
+  width: 1600,
+  height: 900,
+};
+
+export const checkAiResearch = {
+  id: 'ds-guide-check-ai-research',
+  title: 'How to Check AI Research Before You Publish',
+  slug: '/blog/check-ai-research-before-publishing',
+  description: 'Check AI-generated claims against original sources, catch missing conditions and keep a simple evidence log before publishing your next guide or newsletter.',
+  excerpt: 'A practical claim-checking workflow, a fictional worked example and a reusable evidence log for solo publishers.',
+  deck: 'Open the source, match its conditions to your sentence, then decide what to keep, narrow or remove.',
+  seoTitle: 'How to Check AI Research Before Publishing | Domsky',
+  socialTitle: 'Check the Claim Before You Publish',
+  socialDescription: 'A source link is the beginning of a check. Learn how to inspect support, scope and unresolved claims before release.',
+  category: 'Guides',
+  contentType: 'guide',
+  author: PUBLIC_AUTHOR,
+  publishedAt: '2026-12-03',
+  updatedAt: null,
+  verifiedAt: '2026-12-03',
+  status: 'published',
+  tags: ['AI research', 'Source verification', 'Editorial workflow', 'Solo business'],
+  relatedSlugs: ['/blog/ai-daily-workflow-solo-business', '/comparisons/claude-vs-chatgpt-vs-gemini-2026'],
+  readingMinutes: 9,
+  featuredImageRequired: true,
+  featuredImage: { ...cover, caption: 'Editorial diagram. Source, scope and decision summarize the review; the final publication decision stays with the editor.' },
+  ogImage: cover,
+  commercial: false,
+  recommendedUpdateDays: 180,
+  affiliateDisclosureRequired: false,
+  sources: [
+    { id: 'verify-01', title: 'University of Washington Libraries: Evaluating Information — Generative AI', url: 'https://guides.lib.uw.edu/research/evaluate/AI' },
+    { id: 'verify-02', title: 'University of Illinois Library: Searching with Generative AI', url: 'https://guides.library.illinois.edu/c.php?g=1475831&p=10990228' },
+    { id: 'verify-03', title: 'Boston University Libraries: Verifying and Citing Generative AI', url: 'https://library.bu.edu/gen-ai/verifying-citing' },
+  ],
+  verificationPending: [],
+  blocks: [
+    { type: 'paragraph', text: 'Before publishing an AI-assisted guide or newsletter, take the sentences that could change a reader’s decision and check them against the underlying sources. Open each source yourself. If it supports a narrower statement, narrow your wording. If the necessary evidence is missing, hold or remove the claim.' },
+    { type: 'paragraph', text: 'You can do this with a browser and a small document or spreadsheet. An assistant can help identify claims and organize notes, but the publication decision depends on what you can substantiate. Buying another research tool is optional.' },
+    { type: 'note', title: 'What this guide demonstrates', text: ['The workflow and worksheet are Domsky editorial recommendations, informed by the library guidance linked below. The worked example uses a fictional policy, not a real product or a recorded AI test. For our evidence distinctions, see the ', { text: 'review methodology', href: '/methodology' }, '.'] },
+
+    { type: 'heading', level: 2, id: 'find-the-claims', text: '1. Separate the claims from the prose' },
+    { type: 'paragraph', text: 'Read the draft once for statements that a reader could check independently: what a plan includes, a quoted sentence, a number, a date, an integration requirement or a research finding. Give each necessary claim its own row in a ledger. One sentence may contain several claims with different evidence.' },
+    { type: 'paragraph', text: 'Start with facts that determine your recommendation. If a reader would subscribe because a feature is included, that entitlement needs support before the recommendation goes out. Then inspect the remaining factual claims. Prioritizing the important ones does not excuse leaving unsupported details elsewhere in the draft.' },
+    { type: 'paragraph', text: ['The ', { text: 'University of Washington Libraries', href: 'https://guides.lib.uw.edu/research/evaluate/AI' }, ' cautions that plausible AI output may include fabricated information and citations, and calls out names, numbers, dates and quotations for checking. A polished paragraph gives you no substitute for that check.'] },
+    { type: 'quote', text: 'Suggested prompt: Extract the factual claims from this draft. Give each an ID and preserve its exact wording. Flag statements about prices, limits, dates, quotations and eligibility. Do not invent references or mark anything verified. Return a list of claims for an editor to check.' },
+    { type: 'paragraph', text: 'Compare the resulting list with the original paragraph. Keep an unedited copy of the draft so a later wording change does not lose the condition you were investigating.' },
+
+    { type: 'heading', level: 2, id: 'open-the-source', text: '2. Establish that the source exists and is relevant' },
+    { type: 'paragraph', text: 'Follow the citation to the actual page or document. Check the author or organization, title and date. A search result can help you find a document; it does not give you the whole context needed to approve a claim. A link to a provider’s homepage is also too broad when the statement depends on a particular plan or feature.' },
+    { type: 'paragraph', text: ['The ', { text: 'University of Illinois Library', href: 'https://guides.library.illinois.edu/c.php?g=1475831&p=10990228' }, ' recommends checking whether cited material exists, whether its details are correct, and whether it actually supports the AI summary. Access matters: a title or abstract does not establish a conclusion that depends on text you have not read.'] },
+    { type: 'list', items: [
+      'For a software entitlement, find the relevant provider help page or plan documentation. Treat it as the provider’s description, rather than proof of a successful workflow.',
+      'For a research result, locate the paper or report and read the relevant methods, result and limitations. Keep the population and conditions with the finding.',
+      'For a quotation, locate the original passage or recording and check both the words and their context.',
+      'If the source is inaccessible, use another source you can inspect, restrict the sentence to the accessible evidence, or leave the claim unresolved.',
+    ] },
+    { type: 'paragraph', text: ['If a reference cannot be found, ', { text: 'Boston University Libraries', href: 'https://library.bu.edu/gen-ai/verifying-citing' }, ' suggests searching its title and author details, and leaving unconfirmed citations out. Asking the same assistant whether its own citation is real does not complete this process.'] },
+
+    { type: 'heading', level: 2, id: 'match-the-conditions', text: '3. Match the source’s conditions to the sentence' },
+    { type: 'paragraph', text: 'Find the exact passage that bears on the claim. Read the surrounding section, including exceptions and footnotes. Record what the statement applies to: plan, account type, region, billing period, version or trial status when relevant. Also record when you inspected the page; a page’s update date and your check date mean different things.' },
+    { type: 'paragraph', text: 'Pay particular attention to words such as “all,” “unlimited,” “free” and “automatically.” Each can turn a qualified capability into an unsupported promise. A feature being listed does not show that it works with your required connector, handles duplicates or recovers from a failed run. Those are separate questions that may need a practical test.' },
+    { type: 'paragraph', text: 'When sources conflict, save both references and describe the conflict in your notes. Do not silently choose the version that makes the draft stronger. If the conflict changes a buying recommendation, hold that recommendation until it can be resolved or explain the uncertainty directly beside it.' },
+
+    { type: 'heading', level: 2, id: 'worked-example', text: 'A worked example: three sentences, one fictional policy' },
+    { type: 'paragraph', text: 'The following paragraph is invented solely for this exercise. Fieldnote Forms is a fictional service in this guide. The numbers are example data, not a vendor’s current allowances. No assistant was tested to produce the draft claims below.' },
+    { type: 'quote', text: 'Fictional policy: Fieldnote Forms Free includes one owner and up to three active forms per workspace. An owner notification is sent after a form submission. Additional team members require a paid plan. This excerpt does not describe retry behavior when notification delivery fails.' },
+    { type: 'table', caption: 'Manual reasoning from the fictional excerpt, not observed product results', columns: ['Draft claim', 'Evidence check', 'Editorial decision'], rows: [
+      ['“Free includes three active forms per workspace.”', 'The excerpt explicitly includes up to three active forms per workspace.', 'Keep with the qualifier: “Free allows up to three active forms per workspace.”'],
+      ['“The whole team can manage enquiries for free.”', 'The excerpt includes one owner; additional team members need a paid plan.', 'Narrow: “Free includes one owner. Additional team members require a paid plan.”'],
+      ['“You will never miss a notification.”', 'Notification sending is described; delivery and retry behavior are not established.', 'Remove the guarantee. Ask separately what happens after a delivery failure.'],
+    ] },
+    { type: 'paragraph', text: 'Reproduce the check by highlighting the exact words in the excerpt that support each retained sentence. The third claim has no supporting passage. Adding another citation to the same excerpt cannot supply the missing evidence.' },
+    { type: 'paragraph', text: 'In a real article, replace this invented paragraph with the exact source you inspected and retain its URL and conditions. A provider’s stated capability still needs attribution if you have no test record. A proposed test must remain labeled as proposed until it has actually been run.' },
+
+    { type: 'heading', level: 2, id: 'evidence-log', text: '4. Keep a log that supports the editing decision' },
+    { type: 'paragraph', text: 'Use one row per claim. A bookmark list alone will not tell a future editor which sentence each page supported. Keep enough detail to repeat the check without reading the whole research session.' },
+    { type: 'table', caption: 'Blank claim-checking worksheet — copy these fields into your editor or spreadsheet', columns: ['Field', 'What to record'], rows: [
+      ['Claim ID and draft wording', 'A stable ID and the exact sentence being checked.'],
+      ['Source and location', 'Direct URL, title and relevant heading, page or timestamp.'],
+      ['Supporting evidence', 'A short excerpt or precise note about the passage; retain only what you need.'],
+      ['Scope and check date', 'Applicable plan/version, conditions and date you inspected the source.'],
+      ['Decision and final wording', 'Keep, narrow, remove or hold; save the approved sentence.'],
+      ['Open item and owner', 'The missing evidence or test, who will resolve it, and whether it blocks release.'],
+    ] },
+    { type: 'paragraph', text: 'Mark a claim held when the missing evidence could change the reader’s decision. Removing a sentence can be enough when the article remains useful without it. If that sentence was the only basis for your recommendation, revise the recommendation too.' },
+    { type: 'paragraph', text: 'Keep source-backed facts separate from your interpretation. “The documented plan includes one owner” and “that may be enough for a solo operator” are different kinds of statement. The second is a conditional editorial judgment; it depends on the work the operator needs to do.' },
+
+    { type: 'heading', level: 2, id: 'review-the-revision', text: '5. Recheck the edited article and its adaptations' },
+    { type: 'paragraph', text: 'Once you correct the draft, compare its final claims with the ledger. A later rewrite can accidentally drop “up to,” change a trial into a free entitlement, or turn a possible benefit into a measured result. Check headlines, tables, image labels and captions as carefully as body copy.' },
+    { type: 'list', checklist: true, items: [
+      'Every retained factual claim has support that matches its final wording.',
+      'Quotations, names, dates, units and plan conditions agree with the source.',
+      'Provider statements, actual observations and editorial judgments remain distinguishable.',
+      'No held claim quietly appears in the headline, recommendation or visual.',
+      'Links resolve to the intended sources, and the release owner has reviewed the remaining open items.',
+    ] },
+    { type: 'paragraph', text: ['Only adapt the corrected article into an email or social post after this review. Keep the conditions that change the meaning, even when shortening the copy. The ', { text: 'lean content workflow', href: '/blog/ai-daily-workflow-solo-business' }, ' covers that wider handoff from researched idea to approved formats.'] },
+
+    { type: 'heading', level: 2, id: 'next-check', text: 'Start with the sentence that drives your recommendation' },
+    { type: 'paragraph', text: 'Take one current draft and find the claim most likely to make a reader pay, switch or change a workflow. Open its source and write the narrowest useful sentence the evidence supports. Log what remains unknown before editing the rest.' },
+    { type: 'paragraph', text: ['If your current assistant can help organize that work, keep using it. A ', { text: 'different assistant', href: '/comparisons/claude-vs-chatgpt-vs-gemini-2026' }, ' is worth considering only when you can name a task it needs to handle better. The source check remains part of your publishing process whichever tool you choose.'] },
+    { type: 'sources', id: 'sources', title: 'Sources and further reading' },
+  ],
+} satisfies ArticleDocument;

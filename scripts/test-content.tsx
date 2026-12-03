@@ -259,7 +259,8 @@ const draftGuide: ArticleDocument = {...futureGuide,id:'draft-guide-fixture',slu
 const hiddenReview: ArticleDocument = {...futureGuide,id:'review-fixture',slug:'/blog/review-fixture',contentType:'review'};
 const discoveredGroups = buildGuideGroups([...articleCards,...[futureGuide,draftGuide,hiddenReview].map(toArticleCard)], [...articles,futureGuide,draftGuide,hiddenReview]);
 assert.deepEqual(discoveredGroups.slice(0, 2), guideGroups.slice(0, 2), 'Automatic discovery must preserve curated order');
-assert.deepEqual(discoveredGroups.at(-1)?.articles.map(item => item.slug), [futureGuide.slug], 'A new published guide appears automatically; drafts and reviews do not');
+const existingAdditionalGuides = guideGroups.find(group => group.title === 'More guides')?.articles.map(item => item.slug) ?? [];
+assert.deepEqual(discoveredGroups.at(-1)?.articles.map(item => item.slug), [...existingAdditionalGuides, futureGuide.slug], 'A new published guide appears alongside existing additions; drafts and reviews do not');
 const guideHtml = renderToStaticMarkup(<StaticRouter location="/guides"><GuidesPage /></StaticRouter>);
 assert.equal((guideHtml.match(/<h1(?:\s|>)/g) || []).length, 1);
 assert(guideHtml.includes('id="product-reviews"') && guideHtml.includes('Product review archive'));
