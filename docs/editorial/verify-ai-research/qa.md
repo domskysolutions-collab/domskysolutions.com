@@ -30,3 +30,7 @@ Preview files are outside the repository at `D:/domskysolutions/verify-ai-resear
 ## Remaining decisions
 
 Owner editorial/visual approval and release authorization remain pending. No merge, production deployment, email or social distribution performed. Existing large-bundle Vite warning remains; no dependency or unrelated layout changes were introduced. A contextual backlink from the older workflow can be considered in a later edit; it is not required for index discoverability.
+
+## Release authorization — 3 December 2026
+
+The owner subsequently requested “validate, marge nad deploy”, approving this concrete article and cover for merge and production release. This supersedes the pending-approval status above. The visual manifest is now approved; rerun the approval and site-path checks against the unchanged artwork before merge. No newsletter or social distribution is included in this authorization.

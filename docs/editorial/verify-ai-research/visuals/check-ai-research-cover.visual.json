@@ -10,7 +10,7 @@
   "alt": "Editorial diagram summarizing three checks: source, scope and decision.",
   "archetype": "software-workflow",
   "method": "programmatic",
-  "status": "draft",
+  "status": "approved",
   "sourceBrief": "docs/editorial/verify-ai-research/visual-brief.json",
   "maxBytes": 400000
 }
